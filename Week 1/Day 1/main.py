@@ -1,8 +1,6 @@
 
 name = input("Enter student name: ")
-
 num_subjects = int(input("Enter number of subjects: "))
-
 subject_names = []
 marks_list = []
 
@@ -17,11 +15,9 @@ for i in range(num_subjects):
         
     subject_names.append(sub)
     marks_list.append(marks)
-
 total = 0
 for m in marks_list:
     total = total + m
-
 average = total / num_subjects
 
 grade = ""
