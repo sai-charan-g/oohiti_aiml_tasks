@@ -13,3 +13,7 @@ ENV/
 # IDE / Editor files
 .vscode/
 .idea/
+
+# Database files
+*.db
+*.sqlite3
