@@ -1,0 +1,9 @@
+order_id,customer_id,product,amount,customer_name,city
+1,C101,Laptop,1000.0,John Doe,New York
+2,C102,Phone,500.0,Jane Smith,Los Angeles
+3,C103,Tablet,300.0,Bob Johnson,Unknown
+4,C101,Monitor,200.0,John Doe,New York
+5,C104,Headphones,100.0,Alice Brown,Chicago
+6,C105,Keyboard,50.0,Charlie White,Houston
+7,C102,Mouse,250.0,Jane Smith,Los Angeles
+8,C106,Smartwatch,250.0,David Miller,Seattle

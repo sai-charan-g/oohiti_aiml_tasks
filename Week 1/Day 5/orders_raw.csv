@@ -1,0 +1,10 @@
+order_id,customer_id,product,amount
+1,C101,Laptop,1000
+2,C102,Phone,500
+3,C103,Tablet,300
+4,C101,Monitor,200
+5,C104,Headphones,100
+1,C101,Laptop,1000
+6,C105,Keyboard,50
+7,C102,Mouse,
+8,C106,Smartwatch,250
