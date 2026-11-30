@@ -1,0 +1,57 @@
+[
+    {
+        "row_number": 3,
+        "data": [
+            "102",
+            "",
+            "75",
+            "80",
+            "85"
+        ],
+        "reason": "Student ID or Name cannot be empty"
+    },
+    {
+        "row_number": 4,
+        "data": [
+            "103",
+            "Alice Smith",
+            "95",
+            "105",
+            "88"
+        ],
+        "reason": "Marks must be between 0 and 100"
+    },
+    {
+        "row_number": 5,
+        "data": [
+            "104",
+            "Bob Brown",
+            "60",
+            "70",
+            "-5"
+        ],
+        "reason": "Marks must be between 0 and 100"
+    },
+    {
+        "row_number": 6,
+        "data": [
+            "105",
+            "Charlie",
+            "88",
+            "absent",
+            "92"
+        ],
+        "reason": "Marks must be numeric"
+    },
+    {
+        "row_number": 9,
+        "data": [
+            "108",
+            "Frank White",
+            "55",
+            "",
+            "60"
+        ],
+        "reason": "Marks must be numeric"
+    }
+]

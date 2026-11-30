@@ -1,0 +1,4 @@
+student_id,name,maths,science,english,total,average,status
+101,John Doe,85.0,90.0,78.0,253.0,84.33,Pass
+106,David Miller,72.0,68.0,74.0,214.0,71.33,Pass
+107,Emma Watson,90.0,92.0,89.0,271.0,90.33,Pass

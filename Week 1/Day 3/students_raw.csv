@@ -1,0 +1,9 @@
+student_id,name,maths,science,english
+101,John Doe,85,90,78
+102,,75,80,85
+103,Alice Smith,95,105,88
+104,Bob Brown,60,70,-5
+105,Charlie,88,absent,92
+106,David Miller,72,68,74
+107,Emma Watson,90,92,89
+108,Frank White,55,,60
